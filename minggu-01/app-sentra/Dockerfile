@@ -29,4 +29,5 @@ HEALTHCHECK --interval=15s --timeout=3s --start-period=5s --retries=3 \
     CMD python3 -c "import urllib.request as u, sys; \
 sys.exit(0 if u.urlopen('http://127.0.0.1:5000/health').status==200 else 1)"
 
+ENV HOST=0.0.0.0
 CMD ["python3", "src/app.py"]

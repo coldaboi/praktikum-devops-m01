@@ -4,7 +4,7 @@ set -euo pipefail
 # jalankan stage yang cepat sebelum push
 ROOT="$(git rev-parse --show-toplevel)"
 echo "pre-push: menjalankan lint & test..."
-if ! "$ROOT/ci.sh" lint test; then
+if ! "$ROOT/minggu-01/app-sentra/ci.sh" lint test; then
   echo "PUSH DITOLAK: perbaiki error di atas, lalu push ulang." >&2
   exit 1
 fi
